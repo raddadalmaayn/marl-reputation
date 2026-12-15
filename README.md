@@ -6,8 +6,12 @@ Learned adversaries are trained simultaneously with honest agents using MAPPO, c
 searching for exploitable weaknesses across a 12-action, 14-dimensional observation space.
 
 This is the companion evaluation framework to the blockchain system described in:
-> *Unified Blockchain-Based Provenance and Bayesian Reputation Framework for Additive
-> Manufacturing Supply Chains* (under review, IEEE TDSC 2026)
+> R. Almaayn, A. Karukutla, H. B. Tsegaye, P. M. Tshakwanda, H. Kumar, and M. Devetsikiotis,
+> "Unified Blockchain Provenance and Bayesian Reputation for Additive Manufacturing Supply Chains,"
+> *Electronics*, vol. 15, no. 21, art. 5086, 2026. doi: [10.3390/electronics15215086](https://doi.org/10.3390/electronics15215086)
+> (code: [am-unified](https://github.com/raddadalmaayn/am-unified))
+
+The MARL evaluation itself is described in a manuscript in preparation for *Computer Networks* (Elsevier).
 
 ---
 

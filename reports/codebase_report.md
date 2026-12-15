@@ -33,7 +33,7 @@
 
 `marl-reputation` trains multi-agent reinforcement learning (MARL) agents to interact with a **Hyperledger Fabric Bayesian reputation system** (ported from `am-unified` chaincode) inside a PettingZoo AEC environment. The goal is adversarial evaluation: do honest agents learn to behave honestly, and do defense mechanisms hold under rational adversarial pressure?
 
-**Target publication:** IEEE TDSC 2026 — "Adversarial Evaluation of a Blockchain-Based Bayesian Reputation System Using Multi-Agent Reinforcement Learning: Architecture, Defense Mechanisms, and Empirical Analysis"
+**Target publication:** Computer Networks (Elsevier) — "Adversarial Evaluation of a Blockchain-Based Bayesian Reputation System Using Multi-Agent Reinforcement Learning: Architecture, Defense Mechanisms, and Empirical Analysis"
 
 **Parallel draft:** Elsevier Computer Networks (same structure, different template).
 
